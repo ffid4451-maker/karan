@@ -45,7 +45,7 @@ _active_broadcast_cancel = {}
 # ✅ CONFIG
 # ============================================
 
-TOKEN = os.getenv("TOKEN", "9250446965:AAFZU_CBubExBYoN2-rmoNrv7QGv0K0GoYw").strip()
+TOKEN = os.getenv("TOKEN", "9025916025:AAG0Rd6UwFWZNGpm4P_x_Qb1gDMXT0XKHg4").strip()
 ADMIN_ID = int(os.getenv("ADMIN_ID", "8221931283"))
 
 GMAIL_USER = os.getenv("GMAIL_USER", "").strip()
